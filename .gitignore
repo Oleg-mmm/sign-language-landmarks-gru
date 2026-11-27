@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.vscode/
+.DS_Store
+data/
+*.mp4
+*.avi
+*.mov
+*.npy
+*.pt
+*.pth
+*.ckpt
